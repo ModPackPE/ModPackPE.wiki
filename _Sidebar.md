@@ -1,2 +1,2 @@
  - [Home](https://github.com/paperbenni/ModPackPE/wiki)
-   - Installation
+   - [Installation](https://github.com/paperbenni/ModPackPE/wiki/Installation)
